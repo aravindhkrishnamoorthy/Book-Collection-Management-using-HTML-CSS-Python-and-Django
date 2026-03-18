@@ -1,0 +1,60 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DisplayRecord</title>
+    <style>
+        body{
+            font-family: arial, sans-serif;
+            background-color: rgb(249, 249, 249);
+            background-image: url("{% static 'library5.png' %}");
+            background-repeat: repeat;
+        }
+        table{
+            box-shadow: 0 0 10px rgb(48, 46, 46);
+            width: 800px;
+            margin-left: 250px;
+            border-collapse: collapse;
+        }
+        p{
+            margin-left: 550px;
+            color: rgb(42, 61, 102);
+            text-shadow: 1px 1px 3px rgb(110, 116, 131);
+            font-size: 28px;
+        }
+        th{
+            padding: 10px;
+            background-color:rgb(52, 152, 219);
+            color: white;
+        }
+        td{
+            padding: 8px;
+            background-color: rgb(245, 245, 245);
+            color: rgb(33, 33, 33);
+        }
+    </style>
+</head>
+<body>
+    <p>Book List</p>
+    <table border="1">
+        <tr>
+            <th>S.No</th>
+            <th>Book Name</th>
+            <th>Author Name</th>
+            <th>Released Year</th>
+            <th>Country</th>
+        </tr>
+        {% for x in myrecords %}
+        <tr>
+            <td>{{ forloop.counter }}</td>
+            <td>{{ x.book_name }}</td>
+            <td>{{ x.author_name }}</td>
+            <td>{{ x.released_year }}</td>
+            <td>{{ x.country }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+</body>
+</html>

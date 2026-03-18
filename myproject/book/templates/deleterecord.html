@@ -1,0 +1,79 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DeleteRecord</title>
+    <style>
+        body{
+            font-family: arial, sans-serif;
+            margin: 0px;
+            padding: 0px;
+            background-image: url("{% static 'library5.png' %}");
+        }
+        form{
+            width: 550px;
+            height: 300px;
+            margin-left: 400px;
+            margin-top: 150px;
+            box-shadow: 0 0 10px rgb(53, 51, 51);
+            border-radius: 8px;
+            background-color: rgb(249, 249, 249);
+        }
+        p{
+            text-align: center;
+            color: rgb(42, 61, 102);
+            text-shadow: 1px 1px 3px rgb(110, 116, 131);
+            font-size: 28px;
+            padding-top: 35px;
+        }
+        label{
+            color: rgb(42, 61, 102);
+            font-size: 25px;
+            margin-left: 50px;
+        }
+        #bname, #aname{
+            font-size: 15px;
+            color:rgb(1, 9, 26);
+            border: none;
+            box-shadow: 0 0 3px black;
+            border-radius: 5px;
+            width: 250px;
+        }  
+        #bname{
+            margin-left: 35px;
+        }
+        #aname{
+            margin-left: 19px;
+        }
+        #button{
+            margin-top: 15px;
+            color: white;
+            background-color: rgb(52, 152, 219);
+            border: none;
+            border-radius: 5px;
+            padding: 10px 15px;
+            margin-left: 220px; 
+        }
+        #button:hover{
+            background-color: rgb(26, 188, 156);
+            color: white;
+            transition: background-color 0.55, color 0.55s;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <form action="deletingrecord">
+        <p>Delete Book</p>
+        <label for="bname">Book Name: </label>
+        <input type="text" id="bname" name="bname" placeholder="Enter Book Name"><br><br>
+
+        <label for="aname">Author Name: </label>
+        <input type="text" id="aname" name="aname" placeholder="Enter Author Name"><br><br>
+
+        <input type="submit" id="button" value="Delete Book">
+    </form>
+</body>
+</html>

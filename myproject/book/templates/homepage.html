@@ -1,0 +1,64 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homepage</title>
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background-image: url("{% static 'library.png' %}");
+        }
+        div{
+            width: 500px;
+            height: 500px;
+            margin-left: 396px;
+            margin-top: 50px;
+            background-color: rgb(249, 249, 249);
+            box-shadow: 0 0 10px rgb(37, 36, 36);
+            border-radius: 8px;
+        }
+        h1{
+            text-align: center;
+            color: rgb(42, 61, 102);
+            text-shadow: 1px 1px 3px rgb(110, 116, 131);
+            font-size: 35px;
+            padding-top: 18px;
+        }
+
+        a{
+            display: inline-block;
+            font-size: 22px;
+            text-decoration: none;
+            border-radius: 5px;
+            text-align: center;
+            background-color: rgb(52, 152, 219);
+            padding: 14px 25px 15px 25px;
+            margin-left: 125px;
+            margin-top: 10px;
+            height: 21px;
+            width: 200px;
+            color: white;
+        }
+
+        a:hover{
+            background-color: rgb(26, 188, 156);
+            color: white;
+            transition: background-color 0.55, color 0.55s;
+        }
+        
+    </style>
+</head>
+<body>
+    <div>
+        <h1>Book Collection's</h1>
+        <a href="addrecord/">Add New Book</a><br><br>
+        <a href="searchrecord/">Search Book</a><br><br>
+        <a href="displayrecord/">Display Books</a><br><br>
+        <a href="updaterecord/">Update Book</a><br><br>
+        <a href="deleterecord/">Delete Book</a>
+    </div>
+    
+</body>
+</html>

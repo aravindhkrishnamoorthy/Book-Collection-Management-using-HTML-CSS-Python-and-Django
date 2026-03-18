@@ -1,0 +1,92 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UpdateRecord</title>
+    <style>
+        body{
+            font-family: arial, sans-serif;
+            margin: 0px;
+            padding: 0px;
+            background-image: url("{% static 'library2.png' %}")
+        }
+        form{
+            width: 600px;
+            height: 400px;
+            margin-left: 400px;
+            margin-top: 100px;
+            box-shadow: 0 0 10px rgb(59, 58, 58);
+            border-radius: 8px;
+            background-color: rgb(249, 249, 249);
+        }
+        p{
+            text-align: center;
+            color: rgb(42, 61, 102);
+            text-shadow: 1px 1px 3px rgb(110, 116, 131);
+            font-size: 28px;
+            padding-top: 35px;
+        }
+        label{
+            color: rgb(42, 61, 102);
+            font-size: 25px;
+            margin-left: 50px;
+        }
+        #bname, #nbname,#naname, #nryear, #ncountry{
+            font-size: 15px;
+            border: none;
+            box-shadow: 0 0 3px black;
+            border-radius: 5px;
+            width: 250px;
+        }  
+        #nbname{
+            margin-left: 34px;
+        }
+        #bname{
+            margin-left: 33px;
+        }
+        #ncountry{
+            margin-left: 75px;
+        }
+        #button{
+            margin-top: 15px;
+            color: white;
+            background-color: rgb(29, 122, 184);
+            border: none;
+            border-radius: 5px;
+            padding: 10px 15px;
+            margin-left: 225px; 
+        }
+        #button:hover{
+            background-color: rgb(26, 188, 156);
+            color: white;
+            transition: background-color 0.55, color 0.55s;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <form action="updating">
+        <p>Update Details Here</p>
+        <label for="bname">Book Name: </label>
+        <input type="text" id="bname" name="bname" placeholder="Enter Old Book Name"><br><br>
+
+        <label for="nbname">Book Name: </label>
+        <input type="text" id="nbname" name="nbname" placeholder="Enter New Book Name"><br><br>
+
+        <label for="naname">Author's Name: </label>
+        <input type="text" id="naname" name="naname" placeholder="Enter New Author's Name"><br><br>
+
+        <label for="nryear">Released Year: </label>
+        <input type="number" id="nryear" name="nryear" placeholder="Enter New Released Year"><br><br>
+
+        <label for="ncountry">Country: </label>
+        <input type="text" id="ncountry" name="ncountry" placeholder="Enter New Country Name"><br><br>
+
+        <input type="submit" id="button" value="Update Book Details">
+
+        
+    </form>
+</body>
+</html>
